@@ -47,13 +47,13 @@ A modern, comprehensive inventory and order operations suite built for multi-war
 ---
 
 ##  Project 2 (Developed by Ghanaswamy)
- **GitHub Repository Link:**
+ **GitHub Repository Link:** https://github.com/ghanaswamy-05/Project-SmartShelfX
 
 ###  Description
-
+A modern, comprehensive inventory and order operations suite built for multi-warehouse retail environments, featuring advanced analytics and a premium user experience.
 
 **Tech Stack:**
-
+Java 22, Spring Boot 3.3, Spring Security, Spring Data JPA, **PostgreSQL** (Database)
 ---
 
 ##  Project 3 (Developed by Santosh Kumar)
